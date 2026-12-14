@@ -1,0 +1,53 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c",
+  "phase": "dev",
+  "bundle_sha256": "2ac3d59a305c55b87ff936f3aba4c643c00d3f1392a6125e26bd2be679789ed6",
+  "dataset_sha256": null,
+  "harness_version": "harness@8f14df17e276512b45630d3fb32f648f82add051adf9b084d09283d611bb2455 node v26.13.1",
+  "scorer_version": "scorer@ced0c70a718b2e4a48985e043023fa8ac35bf6fd8e79ede3702791c4183bb03c program@49e164c1bcda970b1d451c8e371f5fe6c2f1b7dd483219cc1745c0493c9784e3",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/program/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "140219eff51b97e37886f18db3995be111327341141f266ebf09e9843a9e15f0",
+      "size": 81657
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "6a4fb4921fe8e27550a4cc193f653dd18985eb217957b63b5735fc20bb837477",
+      "size": 18026313
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "47ad24ee3fabf84aae68845c25ec71b2cb81188cd1ce8c79b4eab33eac2bb7ed",
+      "size": 27115
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "99d967d46b098f00480b17acd40f62c422a1e5c9d79a73d28b41ef0845f8cb3e",
+      "size": 22001
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "639e2346da06e72281b7feef9a2b48589c48c8d0009c2efb08d7c334a1f8c59e",
+      "size": 22001
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "ced61d7be9999c8da8ed6997777334689f51349705c7a6a3f85156f974950856",
+      "size": 3420569
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "b4a26564fcb911dd2c14340aa03717e179c2b6649def161fc8a12e1fbaca9b91",
+      "size": 85
+    }
+  ]
+}
